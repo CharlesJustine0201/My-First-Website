@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Hyperlink?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.PasswordField?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="resto.FXMLDocumentController">
+
+    <!-- RIGHT LOGIN FORM PANEL -->
+    <AnchorPane fx:id="si_loginForm" layoutX="0" layoutY="0" prefHeight="415.0" prefWidth="600.0" stylesheets="@style.css">
+        <children>
+            <Label layoutX="344.0" layoutY="67.0" text="| Login Account">
+                <font><Font size="20.0" /></font>
+            </Label>
+            <TextField fx:id="si_username" layoutX="340.0" layoutY="164.0" prefHeight="25.0" prefWidth="220.0" promptText="Username" />
+            <PasswordField fx:id="si_paswword" layoutX="340.0" layoutY="200.0" prefHeight="25.0" prefWidth="220.0" promptText="Password" />
+            <Hyperlink fx:id="si_forgotPass" layoutX="340.0" layoutY="235.0" text="Forgot Password?" />
+            <Button fx:id="si_loginBtn" layoutX="340.0" layoutY="292.0" prefHeight="40.0" prefWidth="220.0" stylesheets="@style.css" text="Login" />
+        </children>
+    </AnchorPane>
+
+    <!-- LEFT REGISTER FORM PANEL -->
+    <AnchorPane fx:id="si_leftForm" layoutX="0" layoutY="0" prefHeight="415.0" prefWidth="300.0">
+        <children>
+            <TextField fx:id="si_leftUser" layoutX="25.0" layoutY="129.0" prefHeight="25.0" prefWidth="220.0" promptText="Username" />
+            <PasswordField fx:id="si_leftPass" layoutX="25.0" layoutY="165.0" prefHeight="25.0" prefWidth="220.0" promptText="Password" />
+            <ComboBox fx:id="si_leftQues" layoutX="25.0" layoutY="204.0" prefHeight="25.0" prefWidth="220.0" promptText="Questions" stylesheets="@style.css" />
+            <PasswordField fx:id="si_leftAns" layoutX="25.0" layoutY="237.0" prefHeight="25.0" prefWidth="220.0" promptText="Answer" />
+            <Label layoutX="25.0" layoutY="69.0" text="| Register Account">
+                <font><Font size="20.0" /></font>
+            </Label>
+            <Button fx:id="si_leftSign" layoutX="33.0" layoutY="306.0" prefHeight="40.0" prefWidth="220.0" stylesheets="@style.css" text="Sign Up" />
+        </children>
+    </AnchorPane>
+
+    <!-- Sliding colored panel (on top) -->
+    <AnchorPane fx:id="leftPane" layoutX="0" layoutY="0" prefHeight="415.0" prefWidth="300.0" stylesheets="@style.css">
+        <children>
+            <Label layoutX="67.0" layoutY="259.0" text="Create Account">
+                <font><Font size="20.0" /></font>
+            </Label>
+
+            <Button fx:id="si_leftCreate" layoutX="25.0" layoutY="302.0" opacity="1" prefHeight="40.0" prefWidth="220.0" stylesheets="@style.css" text="Create new Account" visible="true" />
+
+            <Button fx:id="si_sideAlready" layoutX="25.0" layoutY="302.0" opacity="1" prefHeight="40.0" prefWidth="220.0" stylesheets="@style.css" text="Already have an Account" visible="false" />
+        </children>
+    </AnchorPane>
+
+</AnchorPane>
